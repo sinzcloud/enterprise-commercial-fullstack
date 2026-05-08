@@ -1,0 +1,1 @@
+export const useApi=()=>{const c=useRuntimeConfig();return{get:<T>(u:string)=>$fetch<T>(`${c.public.apiBase}${u}`),post:<T>(u:string,b:any)=>$fetch<T>(`${c.public.apiBase}${u}`,{method:'POST',body:b})}}
